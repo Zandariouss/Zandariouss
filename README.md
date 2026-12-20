@@ -9,12 +9,8 @@
 
 <br />
 
-<!-- Automated Pac-Man Contribution Graph (from the output branch) -->
-<img src="https://raw.githubusercontent.com/Zandariouss/Zandariouss/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" />
-
-<!-- Optional: Drag and drop an Asteroids/space GIF right below if you want one too -->
-<br />
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="160" alt="asteroids space visual" />
+<!-- Dark Pac-Man Contribution Graph (from the output branch) -->
+<img src="https://raw.githubusercontent.com/Zandariouss/Zandariouss/output/pacman-contribution-graph-dark.svg" alt="Dark Pac-Man contribution graph" />
 
 <br />
 <br />
